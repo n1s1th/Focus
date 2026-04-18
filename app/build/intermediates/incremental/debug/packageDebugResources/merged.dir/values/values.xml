@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">This service intercepts "Brainrot" apps (TikTok, Instagram) and replaces them with mindful friction exercises to help you regain focus.</string>
+    <string name="app_name">Brainrot App</string>
+    <style name="Theme.Brainrot" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#00E676</item>
+    </style>
+</resources>
