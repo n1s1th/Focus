@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Brainrot App</string>
+    <string name="accessibility_service_description">This service intercepts "Brainrot" apps (TikTok, Instagram) and replaces them with mindful friction exercises to help you regain focus.</string>
+</resources>
